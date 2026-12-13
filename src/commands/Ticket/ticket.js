@@ -139,7 +139,7 @@ const dmOnClose = interaction.options.getBoolean("dm_on_close") !== false;
             const setupEmbed = createEmbed({ 
                 title: "Support Tickets", 
 description: panelMessage,
-                color: "#FFFFFF"
+                color: "primary"
             });
 
             const ticketButton = new ActionRowBuilder().addComponents(
