@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        state: "Doing RoVoid-X stuff",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
@@ -324,7 +324,7 @@ export const botConfig = {
 
       // Allowed safety limits for account-age requirements.
       // 1 = minimum day, 365 = maximum days.
-      minAccountAge: 1,
+      minAccountAge: 2,
       maxAccountAge: 365,
 
       // If true, user receives a DM after verification.
